@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Glamour Glow Beauty Parlor</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="brand-name">Glamour Glow</div>
+            <div class="loader-ring"></div>
+        </div>
+    </div>
+
+    <div class="custom-cursor"></div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar scrolled">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="logo-icon">✿</div>
+                <div>
+                    <span class="logo-text">Glamour Glow</span>
+                    <span class="logo-sub">Beauty & Wellness</span>
+                </div>
+            </a>
+            <div class="nav-menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html" class="active">Contact</a>
+                <a href="services.html" class="nav-cta">Book Now</a>
+            </div>
+            <button class="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <div class="hero-particles">
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+            <div class="particle"></div><div class="particle"></div><div class="particle"></div>
+        </div>
+        <div class="page-banner-content">
+            <h1 class="page-banner-title">Contact <span class="highlight">Us</span></h1>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Contact Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fas fa-envelope"></i> Get In Touch</div>
+                <h2 class="section-title">We'd Love to <span class="highlight">Hear</span> from You</h2>
+                <p class="section-subtitle">Have questions, want to book, or just want to say hello? Reach out to us through any of the channels below.</p>
+                <div class="section-divider">
+                    <span class="line"></span><i class="fas fa-heart"></i><span class="line"></span>
+                </div>
+            </div>
+
+            <div class="contact-grid">
+                <!-- CONTACT INFO -->
+                <div class="contact-info-cards reveal-left">
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Visit Our Salon</h4>
+                            <p class="contact-info-text">123, MG Road, Near City Center Mall,<br>New Delhi - 110001, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Call Us</h4>
+                            <p class="contact-info-text">
+                                <a href="tel:+919876543210">+91 98765 43210</a><br>
+                                <a href="tel:+911123456789">+91 11 2345 6789</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Email Us</h4>
+                            <p class="contact-info-text">
+                                <a href="mailto:hello@glamourglow.com">hello@glamourglow.com</a><br>
+                                <a href="mailto:bookings@glamourglow.com">bookings@glamourglow.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">WhatsApp</h4>
+                            <p class="contact-info-text">
+                                <a href="https://wa.me/919876543210" target="_blank">+91 98765 43210</a><br>
+                                Quick response guaranteed!
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon"><i class="fas fa-share-alt"></i></div>
+                        <div>
+                            <h4 class="contact-info-title">Follow Us</h4>
+                            <div class="footer-social" style="margin-top: 8px;">
+                                <a href="#" style="border-color: rgba(184,134,11,0.3); color: var(--primary);"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" style="border-color: rgba(184,134,11,0.3); color: var(--primary);"><i class="fab fa-instagram"></i></a>
+                                <a href="#" style="border-color: rgba(184,134,11,0.3); color: var(--primary);"><i class="fab fa-youtube"></i></a>
+                                <a href="#" style="border-color: rgba(184,134,11,0.3); color: var(--primary);"><i class="fab fa-pinterest"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form-card reveal-right">
+                    <h3 class="contact-form-title">Send Us a Message</h3>
+                    <p class="contact-form-sub">Fill out the form below and we'll get back to you within 24 hours.</p>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name <span class="required">*</span></label>
+                                <input type="text" id="contactName" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="contactPhone" placeholder="Your phone number" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address <span class="required">*</span></label>
+                            <input type="email" id="contactEmail" placeholder="Your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Subject <span class="required">*</span></label>
+                            <select id="contactSubject" required>
+                                <option value="">Select Subject</option>
+                                <option>General Inquiry</option>
+                                <option>Book an Appointment</option>
+                                <option>Service Information</option>
+                                <option>Pricing Query</option>
+                                <option>Bridal Consultation</option>
+                                <option>Feedback / Complaint</option>
+                                <option>Career / Job Inquiry</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Message <span class="required">*</span></label>
+                            <textarea id="contactMessage" placeholder="Write your message here..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-submit">
+                            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- MAP -->
+            <div class="contact-map reveal">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3504.233558146498!2d77.2167329!3d28.5672899!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce26b2932a7d3%3A0x6c5b7eb92e899d3b!2sMG%20Road%2C%20New%20Delhi!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKING HOURS -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fas fa-clock"></i> Working Hours</div>
+                <h2 class="section-title" style="color: var(--light);">Our <span class="highlight">Opening</span> Hours</h2>
+                <p class="section-subtitle">Plan your visit — we're open 6 days a week for your beauty needs.</p>
+                <div class="section-divider">
+                    <span class="line"></span><i class="fas fa-clock"></i><span class="line"></span>
+                </div>
+            </div>
+
+            <div class="hours-grid">
+                <div class="hours-card reveal">
+                    <span class="hours-day">Monday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Tuesday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Wednesday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Thursday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Friday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Saturday</span>
+                    <span class="hours-time">10:00 AM - 8:00 PM</span>
+                </div>
+                <div class="hours-card reveal">
+                    <span class="hours-day">Sunday</span>
+                    <span class="hours-time">11:00 AM - 6:00 PM</span>
+                </div>
+                <div class="hours-card closed reveal">
+                    <span class="hours-day">Holidays</span>
+                    <span class="hours-time">By Appointment Only</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header reveal">
+                <div class="section-badge"><i class="fas fa-question-circle"></i> FAQ</div>
+                <h2 class="section-title">Common <span class="highlight">Questions</span></h2>
+                <div class="section-divider">
+                    <span class="line"></span><i class="fas fa-spa"></i><span class="line"></span>
+                </div>
+            </div>
+
+            <div class="faq-container">
+                <div class="faq-item reveal">
+                    <button class="faq-question">Where are you located?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">We are located at 123, MG Road, Near City Center Mall, New Delhi - 110001. We're easily accessible by metro (nearest station: MG Road Station) and have ample parking space available.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Is parking available?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Yes! We have dedicated parking space for our clients. Valet parking is also available on weekends and special occasions.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Do you accept card payments?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Yes, we accept all major credit/debit cards, UPI payments (GPay, PhonePe, Paytm), net banking, and of course, cash. We also accept gift vouchers and membership card payments.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">How do I book an appointment?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">You can book through our website's booking form, call us directly at +91 98765 43210, or send a WhatsApp message. We also accept walk-ins based on availability.</div>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <button class="faq-question">Do you have gift cards?<i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">Yes! We offer beautifully packaged gift cards in various denominations — perfect for birthdays, anniversaries, festivals, or just to pamper someone special. Visit our salon or contact us to purchase.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-banner">
+        <div class="cta-content">
+            <h2 class="cta-title">Let's Make You Beautiful! 🌸</h2>
+            <p class="cta-subtitle">Book your appointment now and experience the Glamour Glow difference.</p>
+            <div class="cta-buttons">
+                <a href="services.html" class="btn btn-dark btn-lg"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+                <a href="https://wa.me/919876543210" target="_blank" class="btn btn-white btn-lg"><i class="fab fa-whatsapp"></i> WhatsApp Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-main">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <div class="footer-logo">Glamour Glow</div>
+                        <div class="footer-logo-sub">Beauty & Wellness</div>
+                        <p>Your premier destination for beauty, wellness, and self-care.</p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-youtube"></i></a>
+                            <a href="#"><i class="fab fa-pinterest"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Home</a></li>
+                            <li><a href="about.html"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Services</a></li>
+                            <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Hair Styling</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Makeup</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Skin Care</a></li>
+                            <li><a href="services.html"><i class="fas fa-chevron-right"></i> Spa</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Contact Info</h4>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>123, MG Road, New Delhi</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>+91 98765 43210</span>
+                        </div>
+                        <div class="footer-contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>hello@glamourglow.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2024 Glamour Glow. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="back-to-top"><i class="fas fa-chevron-up"></i></button>
+    <div class="whatsapp-float"><a href="https://wa.me/919876543210" target="_blank"><i class="fab fa-whatsapp"></i></a></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
